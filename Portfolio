@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALEX VANCE — Director & Cinematographer</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Tailwind Configuration for Apple-inspired Palette -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            apple: {
+              bg: '#FBFBFD',
+              card: '#FFFFFF',
+              subtle: '#F5F5F7',
+              dark: '#1D1D1F',
+              gray: '#86868B',
+              border: '#E5E5E7'
+            }
+          },
+          fontFamily: {
+            sans: ['-apple-system', 'BlinkMacSystemFont', 'SF Pro Display', 'Segoe UI', 'Roboto', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-apple-bg text-apple-dark font-sans antialiased selection:bg-apple-dark selection:text-white">
+
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="sticky top-0 z-40 bg-apple-bg/80 backdrop-blur-md border-b border-apple-border/60 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="text-sm font-semibold tracking-wider uppercase text-apple-dark hover:opacity-70 transition-opacity">
+        Alex Vance <span class="text-apple-gray font-normal">// Cinema</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center space-x-8 text-xs tracking-wide uppercase font-medium text-apple-gray">
+        <a href="#work" class="hover:text-apple-dark transition-colors">Work</a>
+        <a href="#about" class="hover:text-apple-dark transition-colors">About</a>
+        <a href="#contact" class="hover:text-apple-dark transition-colors">Contact</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <a href="#contact" class="hidden md:inline-flex items-center text-xs font-medium px-4 py-2 rounded-full bg-apple-dark text-white hover:bg-black transition-all shadow-sm">
+        Get in Touch
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" class="md:hidden p-2 text-apple-dark focus:outline-none" aria-label="Toggle Navigation">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-apple-bg border-b border-apple-border px-6 py-4 space-y-4 text-sm uppercase tracking-wider font-medium">
+      <a href="#work" class="block text-apple-dark hover:text-apple-gray">Work</a>
+      <a href="#about" class="block text-apple-dark hover:text-apple-gray">About</a>
+      <a href="#contact" class="block text-apple-dark hover:text-apple-gray">Contact</a>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="relative h-[85vh] min-h-[550px] flex items-center justify-center overflow-hidden bg-black">
+    <!-- Background Video Loop -->
+    <video 
+      autoplay 
+      loop 
+      muted 
+      playsinline 
+      class="absolute inset-0 w-full h-full object-cover opacity-60 scale-105">
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-set-of-plateaus-seen-from-the-sky-in-a-sunset-26070-large.mp4" type="video/mp4" />
+    </video>
+
+    <!-- Overlay Gradient for Readability -->
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 text-center text-white px-6 max-w-4xl mx-auto space-y-6">
+      <span class="inline-block text-xs uppercase tracking-[0.2em] font-semibold text-neutral-300 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20">
+        Showreel 2026
+      </span>
+      <h1 class="text-4xl md:text-6xl lg:text-7xl font-semibold tracking-tight text-balance leading-[1.1]">
+        Visual storytelling, refined to its essence.
+      </h1>
+      <p class="text-base md:text-xl text-neutral-300 font-light max-w-2xl mx-auto text-balance">
+        Directing and shooting narrative films, commercials, and visual experiences across the globe.
+      </p>
+      
+      <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <!-- Opens Showreel in Modal -->
+        <button 
+          data-youtube-id="LXb3EKWsInQ" 
+          class="open-modal w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-apple-dark font-medium text-sm hover:bg-neutral-200 transition-all shadow-lg hover:scale-[1.02]">
+          <i data-lucide="play" class="w-4 h-4 fill-apple-dark"></i>
+          Watch Showreel
+        </button>
+        
+        <a href="#work" class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white font-medium text-sm hover:bg-white/20 transition-all">
+          Explore Projects
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WORK / PROJECTS GRID ================= -->
+  <section id="work" class="py-24 max-w-7xl mx-auto px-6">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 border-b border-apple-border pb-6">
+      <div>
+        <h2 class="text-xs uppercase tracking-[0.2em] font-semibold text-apple-gray mb-2">Selected Works</h2>
+        <p class="text-3xl md:text-4xl font-semibold tracking-tight">Recent Films & Projects</p>
+      </div>
+      <p class="text-sm text-apple-gray mt-2 md:mt-0">Click any frame to play full video</p>
+    </div>
+
+    <!-- Responsive Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Project Card 1 -->
+      <div class="group cursor-pointer open-modal" data-youtube-id="L_LUpnjgPso">
+        <div class="relative overflow-hidden rounded-2xl bg-apple-subtle border border-apple-border aspect-video mb-4 shadow-sm group-hover:shadow-md transition-all">
+          <img 
+            src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=80" 
+            alt="The Silence of Peaks" 
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" />
+          <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+            <div class="w-12 h-12 rounded-full bg-white/90 backdrop-blur-md flex items-center justify-center text-apple-dark shadow-xl transform translate-y-2 group-hover:translate-y-0 transition-transform">
+              <i data-lucide="play" class="w-5 h-5 fill-apple-dark ml-0.5"></i>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-between">
+          <h3 class="font-semibold text-lg tracking-tight group-hover:text-apple-gray transition-colors">The Silence of Peaks</h3>
+          <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-apple-subtle text-apple-gray border border-apple-border">Documentary</span>
+        </div>
+        <p class="text-sm text-apple-gray mt-1">Cinematographer / Colorist</p>
+      </div>
+
+      <!-- Project Card 2 -->
+      <div class="group cursor-pointer open-modal" data-youtube-id="dQw4w9WgXcQ">
+        <div class="relative overflow-hidden rounded-2xl bg-apple-subtle border border-apple-border aspect-video mb-4 shadow-sm group-hover:shadow-md transition-all">
+          <img 
+            src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1200&q=80" 
+            alt="Neon Horizon" 
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" />
+          <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+            <div class="w-12 h-12 rounded-full bg-white/90 backdrop-blur-md flex items-center justify-center text-apple-dark shadow-xl transform translate-y-2 group-hover:translate-y-0 transition-transform">
+              <i data-lucide="play" class="w-5 h-5 fill-apple-dark ml-0.5"></i>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-between">
+          <h3 class="font-semibold text-lg tracking-tight group-hover:text-apple-gray transition-colors">Neon Horizon</h3>
+          <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-apple-subtle text-apple-gray border border-apple-border">Commercial</span>
+        </div>
+        <p class="text-sm text-apple-gray mt-1">Director & Editor</p>
+      </div>
+
+      <!-- Project Card 3 -->
+      <div class="group cursor-pointer open-modal" data-youtube-id="ScMzIvxBSi4">
+        <div class="relative overflow-hidden rounded-2xl bg-apple-subtle border border-apple-border aspect-video mb-4 shadow-sm group-hover:shadow-md transition-all">
+          <img 
+            src="https://images.unsplash.com/photo-1518173946687-a4c8a383392e?auto=format&fit=crop&w=1200&q=80" 
+            alt="Echoes in the Mist" 
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" />
+          <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+            <div class="w-12 h-12 rounded-full bg-white/90 backdrop-blur-md flex items-center justify-center text-apple-dark shadow-xl transform translate-y-2 group-hover:translate-y-0 transition-transform">
+              <i data-lucide="play" class="w-5 h-5 fill-apple-dark ml-0.5"></i>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-between">
+          <h3 class="font-semibold text-lg tracking-tight group-hover:text-apple-gray transition-colors">Echoes in the Mist</h3>
+          <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-apple-subtle text-apple-gray border border-apple-border">Music Video</span>
+        </div>
+        <p class="text-sm text-apple-gray mt-1">Director of Photography</p>
+      </div>
+
+      <!-- Project Card 4 -->
+      <div class="group cursor-pointer open-modal" data-youtube-id="L_LUpnjgPso">
+        <div class="relative overflow-hidden rounded-2xl bg-apple-subtle border border-apple-border aspect-video mb-4 shadow-sm group-hover:shadow-md transition-all">
+          <img 
+            src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=80" 
+            alt="Urban Pulse" 
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" />
+          <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+            <div class="w-12 h-12 rounded-full bg-white/90 backdrop-blur-md flex items-center justify-center text-apple-dark shadow-xl transform translate-y-2 group-hover:translate-y-0 transition-transform">
+              <i data-lucide="play" class="w-5 h-5 fill-apple-dark ml-0.5"></i>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-between">
+          <h3 class="font-semibold text-lg tracking-tight group-hover:text-apple-gray transition-colors">Urban Pulse</h3>
+          <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-apple-subtle text-apple-gray border border-apple-border">Fashion</span>
+        </div>
+        <p class="text-sm text-apple-gray mt-1">Cinematographer</p>
+      </div>
+
+      <!-- Project Card 5 -->
+      <div class="group cursor-pointer open-modal" data-youtube-id="LXb3EKWsInQ">
+        <div class="relative overflow-hidden rounded-2xl bg-apple-subtle border border-apple-border aspect-video mb-4 shadow-sm group-hover:shadow-md transition-all">
+          <img 
+            src="https://images.unsplash.com/photo-1500462875556-330039580218?auto=format&fit=crop&w=1200&q=80" 
+            alt="Architectural Forms" 
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" />
+          <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+            <div class="w-12 h-12 rounded-full bg-white/90 backdrop-blur-md flex items-center justify-center text-apple-dark shadow-xl transform translate-y-2 group-hover:translate-y-0 transition-transform">
+              <i data-lucide="play" class="w-5 h-5 fill-apple-dark ml-0.5"></i>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-between">
+          <h3 class="font-semibold text-lg tracking-tight group-hover:text-apple-gray transition-colors">Architectural Forms</h3>
+          <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-apple-subtle text-apple-gray border border-apple-border">Short Film</span>
+        </div>
+        <p class="text-sm text-apple-gray mt-1">Director</p>
+      </div>
+
+      <!-- Project Card 6 -->
+      <div class="group cursor-pointer open-modal" data-youtube-id="ScMzIvxBSi4">
+        <div class="relative overflow-hidden rounded-2xl bg-apple-subtle border border-apple-border aspect-video mb-4 shadow-sm group-hover:shadow-md transition-all">
+          <img 
+            src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=1200&q=80" 
+            alt="Velocity & Vision" 
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" />
+          <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+            <div class="w-12 h-12 rounded-full bg-white/90 backdrop-blur-md flex items-center justify-center text-apple-dark shadow-xl transform translate-y-2 group-hover:translate-y-0 transition-transform">
+              <i data-lucide="play" class="w-5 h-5 fill-apple-dark ml-0.5"></i>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-between">
+          <h3 class="font-semibold text-lg tracking-tight group-hover:text-apple-gray transition-colors">Velocity & Vision</h3>
+          <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-apple-subtle text-apple-gray border border-apple-border">Automotive</span>
+        </div>
+        <p class="text-sm text-apple-gray mt-1">Camera Operator</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ME SECTION ================= -->
+  <section id="about" class="py-24 bg-apple-subtle border-y border-apple-border">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- Portrait Image -->
+      <div class="lg:col-span-5 relative">
+        <div class="aspect-[4/5] rounded-3xl overflow-hidden bg-white shadow-sm border border-apple-border">
+          <img 
+            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80" 
+            alt="Alex Vance" 
+            class="w-full h-full object-cover" />
+        </div>
+      </div>
+
+      <!-- Bio & Stats -->
+      <div class="lg:col-span-7 space-y-6">
+        <span class="text-xs uppercase tracking-[0.2em] font-semibold text-apple-gray">About the Filmmaker</span>
+        <h2 class="text-3xl md:text-5xl font-semibold tracking-tight text-balance">
+          Crafting emotional depth through light, motion, and precise composition.
+        </h2>
+        <p class="text-apple-gray text-base md:text-lg leading-relaxed">
+          I’m Alex Vance, an independent director and cinematographer with over 8 years of experience creating visual campaigns, narrative films, and high-impact music videos. My work blends documentary realism with cinematic polish.
+        </p>
+        <p class="text-apple-gray text-base leading-relaxed">
+          Based in Los Angeles and available worldwide. Equipped with RED, ARRI, and custom anamorphic lens packages ready for global travel.
+        </p>
+
+        <!-- Minimalist Stats Grid -->
+        <div class="grid grid-cols-3 gap-6 pt-6 border-t border-apple-border">
+          <div>
+            <p class="text-3xl font-semibold tracking-tight">8+</p>
+            <p class="text-xs text-apple-gray mt-1 uppercase tracking-wider">Years Exp.</p>
+          </div>
+          <div>
+            <p class="text-3xl font-semibold tracking-tight">60+</p>
+            <p class="text-xs text-apple-gray mt-1 uppercase tracking-wider">Films Delivered</p>
+          </div>
+          <div>
+            <p class="text-3xl font-semibold tracking-tight">12</p>
+            <p class="text-xs text-apple-gray mt-1 uppercase tracking-wider">Festival Awards</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <section id="contact" class="py-28 max-w-7xl mx-auto px-6 text-center">
+    <div class="max-w-3xl mx-auto space-y-8">
+      <span class="text-xs uppercase tracking-[0.2em] font-semibold text-apple-gray">Get In Touch</span>
+      <h2 class="text-4xl md:text-6xl font-semibold tracking-tight text-balance">
+        Let’s bring your story to life.
+      </h2>
+      <p class="text-apple-gray text-base md:text-lg max-w-xl mx-auto">
+        Currently taking on select commercial projects, feature films, and creative collaborations for 2026.
+      </p>
+
+      <!-- Email Pill Link -->
+      <div class="pt-2">
+        <a 
+          href="mailto:alex@vancefilms.com" 
+          class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-apple-dark text-white font-medium text-base hover:bg-black transition-all shadow-md hover:scale-105">
+          <i data-lucide="mail" class="w-5 h-5"></i>
+          alex@vancefilms.com
+        </a>
+      </div>
+
+      <!-- Social Media Pills -->
+      <div class="pt-8 flex flex-wrap justify-center gap-3">
+        <a href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-apple-border text-xs font-medium hover:bg-apple-subtle transition-colors">
+          <i data-lucide="instagram" class="w-4 h-4 text-apple-gray"></i> Instagram
+        </a>
+        <a href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-apple-border text-xs font-medium hover:bg-apple-subtle transition-colors">
+          <i data-lucide="youtube" class="w-4 h-4 text-apple-gray"></i> YouTube
+        </a>
+        <a href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-apple-border text-xs font-medium hover:bg-apple-subtle transition-colors">
+          <i data-lucide="video" class="w-4 h-4 text-apple-gray"></i> Vimeo
+        </a>
+        <a href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-apple-border text-xs font-medium hover:bg-apple-subtle transition-colors">
+          <i data-lucide="linkedin" class="w-4 h-4 text-apple-gray"></i> LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="border-t border-apple-border py-8 text-center text-xs text-apple-gray bg-apple-bg">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p>© 2026 Alex Vance. All rights reserved.</p>
+      <p class="font-normal">Designed with Minimal Precision</p>
+    </div>
+  </footer>
+
+  <!-- ================= YOUTUBE VIDEO LIGHTBOX MODAL ================= -->
+  <div 
+    id="videoModal" 
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-lg transition-all duration-300">
+    
+    <!-- Modal Inner Box -->
+    <div class="relative w-full max-w-5xl aspect-video bg-black rounded-2xl overflow-hidden shadow-2xl border border-white/10">
+      <!-- Close Button -->
+      <button 
+        id="closeModal" 
+        class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/60 text-white hover:bg-white hover:text-black transition-colors flex items-center justify-center"
+        aria-label="Close Video">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+
+      <!-- Dynamic YouTube Embed Iframe -->
+      <iframe 
+        id="youtubeIframe" 
+        class="w-full h-full" 
+        src="" 
+        title="Video Player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Mobile Navigation Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // YouTube Video Lightbox Modal Controller
+    const modal = document.getElementById('videoModal');
+    const iframe = document.getElementById('youtubeIframe');
+    const openBtns = document.querySelectorAll('.open-modal');
+    const closeModalBtn = document.getElementById('closeModal');
+
+    // Open Modal Logic
+    openBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const videoId = btn.getAttribute('data-youtube-id');
+        if (videoId) {
+          // Set YouTube embed URL with autoplay enabled
+          iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+          document.body.style.overflow = 'hidden'; // Lock background scroll
+        }
+      });
+    });
+
+    // Close Modal Logic
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      iframe.src = ''; // Clear iframe src to stop video audio
+      document.body.style.overflow = 'auto'; // Restore scroll
+    }
+
+    closeModalBtn.addEventListener('click', closeModal);
+
+    // Close Modal when clicking outside the player frame
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        closeModal();
+      }
+    });
+
+    // Close Modal on ESC Key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeModal();
+      }
+    });
+  </script>
+</body>
+</html>
